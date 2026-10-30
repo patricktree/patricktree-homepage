@@ -69,6 +69,12 @@ let nextConfig = createNextConfig({
         destination: "/tidbits/wsl-and-ubuntu-web-dev-setup",
         permanent: true,
       },
+      {
+        // Preserve links in CVs that were sent with this incorrect slug.
+        source: "/projects/cup-create-an-audiobook-from-url",
+        destination: "/projects/cup-create-an-audiobook-from-a-url",
+        permanent: true,
+      },
     ];
   },
 
