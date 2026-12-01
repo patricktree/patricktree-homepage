@@ -5,6 +5,8 @@ const config: KnipConfig = {
   ignore: [
     /* ignore the patricktree-stack packages themselves, since they are not part of this monorepo */
     ".patricktree-stack/**",
+    /* third-party skills vendored by the skills CLI; their example code is not part of this monorepo */
+    ".agents/**",
   ],
   workspaces: {
     ".": {

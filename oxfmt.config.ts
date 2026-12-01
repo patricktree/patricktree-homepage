@@ -7,6 +7,11 @@ const baseConfig = createBaseConfig({
 
 export default defineConfig({
   ...baseConfig,
+  ignorePatterns: [
+    ...baseConfig.ignorePatterns,
+    /* third-party skills vendored by the skills CLI, kept as upstream wrote them */
+    ".agents/**",
+  ],
   sortImports: {
     customGroups: [
       /* create a group for patricktree-homepage packages to separate them from other external dependencies */

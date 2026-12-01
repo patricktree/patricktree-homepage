@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "skills": {
+    "modern-web-guidance": {
+      "source": "GoogleChrome/modern-web-guidance",
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "sourceType": "github",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002"
+    },
+    "node": {
+      "source": "mcollina/skills",
+      "commit": "c75d70dbfbe991d8cec42aeda0b64ff14fbb9ac7",
+      "sourceType": "github",
+      "skillPath": "skills/node/SKILL.md",
+      "computedHash": "00efdd7392ec937a8db0a33f5562a74af20e67504002ad18c83996b1726596e6"
+    },
+    "node-ts-commander-cli": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/node-ts-commander-cli/SKILL.md",
+      "computedHash": "64f266e3d816834aef5aeb0cd444f377b2bdbb5dac5d73672dbe0b2b29f01dee"
+    },
+    "nodejs-best-practices": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/nodejs-best-practices/SKILL.md",
+      "computedHash": "f67fa1588f1d4c21e66741fcf217a9a1f07e7774dc1fd3faa90fa3cf0c99ebe5"
+    },
+    "nodejs-package-json": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/nodejs-package-json/SKILL.md",
+      "computedHash": "05c314dcebc02fc064c39b30d2d0c7d31d84036d00f6b6be4b7b6e3ec5fe8e8a"
+    },
+    "pnpm": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/pnpm/SKILL.md",
+      "computedHash": "2ce524b06a8ef1e4781c4cbada34cbde9be8ca4c89bfb7ba85153d4e35d27752"
+    },
+    "turborepo": {
+      "source": "vercel/turborepo",
+      "commit": "be9d879a4c4e5cb877f732f865819aa82a62c5d8",
+      "sourceType": "github",
+      "skillPath": "skills/turborepo/SKILL.md",
+      "computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4"
+    },
+    "typescript-magician": {
+      "source": "mcollina/skills",
+      "commit": "c75d70dbfbe991d8cec42aeda0b64ff14fbb9ac7",
+      "sourceType": "github",
+      "skillPath": "skills/typescript-magician/SKILL.md",
+      "computedHash": "61c5ae79e5591227fa87a34e7866d3ba9080414ca0f518054e7803b5914790b9"
+    },
+    "typescript-project-setup": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/typescript-project-setup/SKILL.md",
+      "computedHash": "6e1cc0a37b6b850e3eb3a88ba51fdeb423001592aac03229da8d4ab553e75061"
+    },
+    "vitest-project-setup": {
+      "source": "patricktree/agent-stuff",
+      "commit": "50717cb0dfd07803dc95339bb357033b591ef972",
+      "sourceType": "github",
+      "skillPath": "skills/vitest-project-setup/SKILL.md",
+      "computedHash": "f041695c2a27a5ccc7e9be045b2e1d570590357bf928084c321c715572f59eab"
+    },
+    "write-markdown": {
+      "source": "patricktree/agent-stuff",
+      "commit": "02a212c77498c5958250bc8d29a833fb61705b1e",
+      "sourceType": "github",
+      "skillPath": "skills/write-markdown/SKILL.md",
+      "computedHash": "5b355b2ad626effa2c0d1a392fd832de8134ce468de8dee0347d5702a0ffc6cc"
+    }
+  }
+}
